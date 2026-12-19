@@ -1,0 +1,7 @@
+Exercise,n survivors,n healthy,Survivors,Healthy,Adjusted Difference (95% CI),Adjusted p (Holm),Effect size d,"Format shift, healthy only (KDI, small copy minus as recorded)"
+Clasp and Spread,10,10,0.86,0.97,-0.11 (-0.41 to +0.19),1.0000,-0.30,+0.00 (n 10)
+Deep Breathing,10,10,0.82,1.00,-0.18 (-0.71 to +0.27),1.0000,-0.31,+0.04 (n 10)
+Horizontal Pumping,10,10,0.91,0.96,-0.05 (-0.43 to +0.26),1.0000,-0.11,-0.01 (n 10)
+Overhead Pumping,10,10,0.78,0.98,-0.20 (-0.64 to +0.18),1.0000,-0.42,-0.03 (n 10)
+Pushdown Pumping,10,10,0.92,0.95,-0.03 (-0.38 to +0.29),1.0000,-0.06,+0.08 (n 10)
+Shoulder Roll,10,10,0.78,1.02,-0.24 (-0.60 to +0.10),1.0000,-0.55,-0.03 (n 10)

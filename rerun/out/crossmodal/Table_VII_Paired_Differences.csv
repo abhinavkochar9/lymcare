@@ -1,0 +1,9 @@
+analysis,comparison,delta_kappa,ci_lo,ci_hi
+main,Kinematics + EMG vs Kinematics,0.231,-0.249,0.577
+main,Kinematics + Pain vs Kinematics,0.196,-0.275,0.631
+main,Kinematics + EMG + Pain vs Kinematics,0.331,-0.048,0.631
+main,Kinematics + EMG + Pain vs Pain,-0.227,-0.484,0.078
+pain unanswered = zero,Kinematics + EMG vs Kinematics,0.231,-0.249,0.577
+pain unanswered = zero,Kinematics + Pain vs Kinematics,0.403,0.004,0.714
+pain unanswered = zero,Kinematics + EMG + Pain vs Kinematics,0.35,0.0,0.638
+pain unanswered = zero,Kinematics + EMG + Pain vs Pain,-0.111,-0.506,0.314

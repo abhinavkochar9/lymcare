@@ -1,0 +1,8 @@
+Vicon comparison in pixel units (protocol section 9), healthy only
+   (the ten per-participant lines are left out of the public copy)
+   decision: {'motion': np.int64(8), 'neither': np.int64(2)}
+   matched: n 120, MAE 36.7, bias 32.6, r 0.876, ICC(2,1) 0.653, LoA [np.float64(-32.2), np.float64(97.3)]
+   stand-alone: n 120, MAE 38.2, bias 33.4, r 0.877, ICC(2,1) 0.643, LoA [np.float64(-35.7), np.float64(102.5)]
+   OLD locked (0..1 units, every third frame, stand-alone video): n 118, MAE 28.6, bias 25.5, r 0.867, ICC(2,1) 0.701, LoA [-29.7, 80.6]
+   OLD locked pairs, standard ICC(2,1): n 118, MAE None, bias None, r None, ICC(2,1) 0.711, LoA None
+   videos used (matched variant): {'motion': np.int64(8), 'stand-alone': np.int64(2)}

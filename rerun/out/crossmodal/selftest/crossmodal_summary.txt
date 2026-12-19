@@ -1,0 +1,84 @@
+Cross-modal and ablation tables on the rerun values (protocol section 11)  [SELFTEST: made-up data]
+survivor recordings with a rerun KDI: 84 from 14 participants; EMG recordings: 84 from 14; both: 84 from 14
+pain reports: 14; body diagram: marked 12, blank 1, written none 1; severity items unanswered: 1, 0, 0
+
+TABLE VI, KDI against the EMG measures, trial level (exercise-adjusted Spearman, participant bootstrap, Holm)
+   emg_mean_rms         rho +0.698 (+0.454 to +0.828), Holm p 1.09e-12, n 84 / 14 participants   | OLD rho -0.096 (-0.267 to +0.081), n 166
+   emg_peak_rms         rho +0.653 (+0.364 to +0.804), Holm p 9.62e-11, n 84 / 14 participants   | OLD rho -0.066 (-0.231 to +0.107), n 166
+   emg_coactivation     rho -0.045 (-0.234 to +0.132), Holm p 1, n 84 / 14 participants   | OLD rho +0.004 (-0.178 to +0.192), n 166
+   emg_bilateral_asym   rho +0.075 (-0.125 to +0.244), Holm p 1, n 84 / 14 participants   | OLD rho +0.085 (-0.081 to +0.239), n 166
+   emg_mdf_mean         rho +0.021 (-0.200 to +0.223), Holm p 1, n 84 / 14 participants   | OLD rho +0.061 (-0.110 to +0.243), n 166
+   mean__mdf_slope      rho +0.095 (-0.103 to +0.295), Holm p 1, n 84 / 14 participants   | OLD rho -0.188 (-0.371 to +0.019), n 166
+   mean__rms_drift      rho +0.147 (-0.051 to +0.324), Holm p 0.907, n 84 / 14 participants   | OLD rho +0.017 (-0.134 to +0.158), n 166
+   (mean and peak RMS, co-activation and asymmetry use the amplitude columns, as the old code did; the session-relative version is in the normalization table)
+
+TABLE VI, pain rows, participant level (values centred within exercise, averaged per participant)
+
+   MAIN: no area marked, or item unanswered = missing
+      KDI vs pain burden                       +0.860 (+0.428 to +0.993), p 0.000336, Holm 0.000671, participants 12
+      KDI: any pain vs none                    participants 12  [not estimable: any pain 12, none 0 (each group needs 3)]
+      EMG mean RMS vs pain burden              +0.906 (+0.572 to +0.993), p 4.93e-05, Holm 0.000148, participants 12
+      EMG bilateral asymmetry vs pain burden   -0.220 (-0.876 to +0.483), p 0.491, Holm 0.491, participants 12
+
+   SENSITIVITY: no area marked, or item unanswered = zero (the old code's rule)
+      KDI vs pain burden                       +0.480 (-0.208 to +0.937), p 0.0824, Holm 0.242, participants 14
+      KDI: any pain vs none                    participants 14  [not estimable: any pain 12, none 2 (each group needs 3)]
+      EMG mean RMS vs pain burden              +0.482 (-0.190 to +0.964), p 0.0807, Holm 0.242, participants 14
+      EMG bilateral asymmetry vs pain burden   +0.173 (-0.568 to +0.731), p 0.553, Holm 0.553, participants 14
+
+   OTHER READING: the word 'none' written on the diagram = zero, blank diagram = missing
+      KDI vs pain burden                       +0.523 (-0.204 to +0.982), p 0.0667, Holm 0.141, participants 13
+      KDI: any pain vs none                    participants 13  [not estimable: any pain 12, none 1 (each group needs 3)]
+      EMG mean RMS vs pain burden              +0.559 (-0.168 to +0.986), p 0.047, Holm 0.141, participants 13
+      EMG bilateral asymmetry vs pain burden   -0.028 (-0.763 to +0.606), p 0.928, Holm 0.928, participants 13
+
+TABLE VII, ablation over the reviewed cases (leave-one-participant-out ridge; target: the original panel's consensus on overall quality)
+   cases 16; without a kinematic row 1; without repetition consistency 7; without any EMG 0; without a pain burden 0
+
+   main: 16 cases, 8 participants
+      Kinematics                 kappa +0.780 [0.308, 0.918]     MAE 0.415 [0.231, 0.643]
+      EMG                        kappa +0.343 [0.050, 0.463]     MAE 0.784 [0.605, 1.012]
+      Pain                       kappa +0.304 [0.000, 0.459]     MAE 0.740 [0.513, 0.992]
+      Kinematics + EMG           kappa +0.786 [0.392, 0.880]     MAE 0.344 [0.226, 0.470]
+      Kinematics + Pain          kappa +0.815 [0.429, 0.914]     MAE 0.404 [0.267, 0.579]
+      EMG + Pain                 kappa +0.343 [0.050, 0.463]     MAE 0.762 [0.591, 0.978]
+      Kinematics + EMG + Pain    kappa +0.743 [0.333, 0.842]     MAE 0.412 [0.257, 0.558]
+      strongest reduced model: Kinematics + Pain
+
+   pain unanswered = zero: 16 cases, 8 participants
+      Kinematics                 kappa +0.780 [0.308, 0.918]     MAE 0.415 [0.231, 0.643]
+      EMG                        kappa +0.343 [0.050, 0.463]     MAE 0.784 [0.605, 1.012]
+      Pain                       kappa -0.128 [-0.394, 0.000]    MAE 0.975 [0.580, 1.447]
+      Kinematics + EMG           kappa +0.786 [0.392, 0.880]     MAE 0.344 [0.226, 0.470]
+      Kinematics + Pain          kappa +0.840 [0.440, 0.954]     MAE 0.478 [0.279, 0.719]
+      EMG + Pain                 kappa +0.343 [0.050, 0.463]     MAE 0.757 [0.584, 0.979]
+      Kinematics + EMG + Pain    kappa +0.786 [0.392, 0.880]     MAE 0.430 [0.274, 0.595]
+      strongest reduced model: Kinematics + Pain
+
+EMG NORMALIZATION STABILITY (session peak, 95th percentile, session mean)
+   KDI vs mean relative activation (exercise-adjusted Spearman): session_peak rho=0.685 (p=0.000); robust_p95 rho=0.673 (p=0.000); within_mean rho=0.683 (p=0.000)
+   Ablation, all three modalities, EMG block per normalization (weighted kappa; fixed alpha 10): session_peak k=0.650 (MAE 0.468); robust_p95 k=0.738 (MAE 0.405); within_mean k=0.719 (MAE 0.415)
+   Rank correlation of relative activation with the session-peak version (mean over channels): session_peak 1.000; robust_p95 0.702; within_mean 0.675
+
+POSITION IN THE SESSION (descriptive)
+   participants with two or more timed exercises: 10; exercise pairs seen in both orders: 15
+   KDI per position (descriptive)                   +0.2937 (+0.2362 to +0.3512), p 1.35e-23, n 60 / 10 participants  [change per position; order and exercise are confounded: descriptive only]
+   Smoothness per position (descriptive)            -0.0993 (-0.2544 to +0.0558), p 0.21, n 60 / 10 participants  [change per position; order and exercise are confounded: descriptive only]
+   Median-frequency slope per position (descriptive) +0.0001 (-0.0001 to +0.0002), p 0.328, n 60 / 10 participants  [change per position; order and exercise are confounded: descriptive only]
+   RMS drift per position (descriptive)             +0.0029 (-0.0117 to +0.0174), p 0.701, n 60 / 10 participants  [change per position; order and exercise are confounded: descriptive only]
+
+   ok    planted KDI-EMG link found (mean RMS, rho > 0.3, Holm p < 0.05)
+   ok    screened channels do not blank the EMG measures
+   ok    planted KDI-pain link found at participant level (rho > 0.3)
+   ok    main rule: the two participants with no area marked are missing (12 of 14)
+   ok    zero rule: all 14 participants enter
+   ok    other reading: 13 participants enter
+   ok    any pain vs none is reported as not estimable when a group is under 3
+   ok    Holm skips the row that is not estimable
+   ok    ablation: all seven configurations on the same 16 cases
+   ok    ablation: the case without a kinematic row is kept
+   ok    ablation: planted kinematic link found (kappa > 0.3) and beats pain
+   ok    normalization table has its three rows
+   ok    positions: 10 participants, planted rise of KDI with position found
+
+SELFTEST: 13 of 13 checks passed (made-up data only)

@@ -1,0 +1,35 @@
+cohort,exercise,what,n
+healthy,ClaspAndSpread,arms with a repetition: 2,25
+healthy,ClaspAndSpread,files,25
+healthy,DeepBreathing,arms with a repetition: 0,2
+healthy,DeepBreathing,arms with a repetition: 1,1
+healthy,DeepBreathing,arms with a repetition: 2,22
+healthy,DeepBreathing,files,25
+healthy,HorizontalPumping,arms with a repetition: 2,25
+healthy,HorizontalPumping,files,25
+healthy,OverheadPumping,arms with a repetition: 2,25
+healthy,OverheadPumping,files,25
+healthy,PushdownPumping,arms with a repetition: 2,25
+healthy,PushdownPumping,files,25
+healthy,ShoulderRoll,arms with a repetition: 2,25
+healthy,ShoulderRoll,files,25
+survivor,ClaspAndSpread,arms with a repetition: 0,1
+survivor,ClaspAndSpread,arms with a repetition: 2,27
+survivor,ClaspAndSpread,files,28
+survivor,DeepBreathing,arms with a repetition: 0,7
+survivor,DeepBreathing,arms with a repetition: 1,4
+survivor,DeepBreathing,arms with a repetition: 2,17
+survivor,DeepBreathing,files,28
+survivor,HorizontalPumping,arms with a repetition: 0,11
+survivor,HorizontalPumping,arms with a repetition: 2,17
+survivor,HorizontalPumping,files,28
+survivor,OverheadPumping,arms with a repetition: 0,8
+survivor,OverheadPumping,arms with a repetition: 2,20
+survivor,OverheadPumping,files,28
+survivor,PushdownPumping,arms with a repetition: 1,2
+survivor,PushdownPumping,arms with a repetition: 2,26
+survivor,PushdownPumping,files,28
+survivor,ShoulderRoll,arms with a repetition: 0,1
+survivor,ShoulderRoll,arms with a repetition: 1,4
+survivor,ShoulderRoll,arms with a repetition: 2,23
+survivor,ShoulderRoll,files,28

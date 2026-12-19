@@ -1,0 +1,7 @@
+Exercise,survivor trials,survivor KDI,"mean |z| angular_deviation, survivors","mean |z| angular_deviation, healthy","share of survivor KDI, angular_deviation","mean |z| rom_deviation, survivors","mean |z| rom_deviation, healthy","share of survivor KDI, rom_deviation","mean |z| smoothness, survivors","mean |z| smoothness, healthy","share of survivor KDI, smoothness","mean |z| bilateral_diff, survivors","mean |z| bilateral_diff, healthy","share of survivor KDI, bilateral_diff"
+Deep Breathing,21,0.74,0.62,0.94,0.218,0.88,0.96,0.309,0.61,1.08,0.213,0.91,0.98,0.26
+Overhead Pumping,20,4.0,2.52,1.02,0.157,6.76,0.97,0.422,4.9,0.94,0.307,1.82,0.95,0.114
+Pushdown Pumping,28,2.36,0.88,0.97,0.095,2.69,0.94,0.292,3.63,0.93,0.393,2.18,0.92,0.22
+Horizontal Pumping,17,1.0,0.91,0.92,0.228,0.79,0.98,0.196,1.14,0.98,0.283,1.17,0.96,0.292
+Shoulder Roll,27,0.92,1.1,1.02,0.307,0.9,0.92,0.252,0.67,0.89,0.187,1.06,1.22,0.254
+Clasp and Spread,27,1.04,1.22,0.96,0.295,1.04,0.97,0.252,0.89,0.97,0.214,0.99,0.94,0.239

@@ -1,0 +1,7 @@
+exercise,r_stand_alone,r_motion
+ClaspAndSpread,0.918,0.954
+DeepBreathing,0.837,0.941
+HorizontalPumping,0.792,0.985
+OverheadPumping,0.907,0.998
+PushdownPumping,0.849,0.988
+ShoulderRoll,0.725,0.759

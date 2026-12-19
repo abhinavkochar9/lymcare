@@ -1,0 +1,14 @@
+POST HOC checks on the KDI of the scoring run (amendment 7). The full-sample analysis stays primary.
+scored recordings: survivors 140, healthy 60
+
+1 and 2. Medians and the rank-based comparison (Mann-Whitney, two-sided)
+   Clasp and Spread   n 27/10  median  0.79 vs  0.79  (mean  1.04 vs  0.96)  p 0.8241, Holm over all six 1.0000  | above 5: survivors 0, healthy 0
+   Deep Breathing     n 21/10  median  0.73 vs  0.79  (mean  0.74 vs  1.02)  p 0.5125, Holm over all six 1.0000  | above 5: survivors 0, healthy 0
+   Horizontal Pumping n 17/10  median  0.78 vs  0.76  (mean  1.00 vs  0.96)  p 0.9001, Holm over the three pumping exercises 0.9001, Holm over all six 1.0000  | above 5: survivors 0, healthy 0
+   Overhead Pumping   n 20/10  median  2.13 vs  0.85  (mean  4.00 vs  0.97)  p 0.0034, Holm over the three pumping exercises 0.0100, Holm over all six 0.0201  | above 5: survivors 5, healthy 0
+   Pushdown Pumping   n 28/10  median  1.78 vs  0.78  (mean  2.36 vs  0.94)  p 0.0033, Holm over the three pumping exercises 0.0100, Holm over all six 0.0201  | above 5: survivors 1, healthy 0
+   Shoulder Roll      n 27/10  median  0.77 vs  0.90  (mean  0.92 vs  1.02)  p 0.4832, Holm over all six 1.0000  | above 5: survivors 0, healthy 0
+
+3 and 4. Overhead Pumping: survivor recordings with KDI above 5: 5 of 20; they carry 67% of the summed survivor KDI for the exercise (53.3 of 80.0); their values run from 5.7 to 17.2
+   all scored recordings (primary): n 20/10  4.00 vs 0.97  diff +3.03 (+1.16 to +5.21)  d 0.77  p 0.0035, Holm over six 0.0174  | medians 2.13 vs 0.85, rank test p 0.0034
+   without the 5 Overhead Pumping survivor recordings above 5 (post hoc): n 15/10  1.78 vs 0.97  diff +0.81 (+0.18 to +1.49)  d 0.88  p 0.0148, Holm over six 0.0742  | medians 1.55 vs 0.85, rank test p 0.0213

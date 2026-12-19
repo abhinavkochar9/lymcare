@@ -1,0 +1,4 @@
+Analysis,session_peak,robust_p95,within_mean,n,OLD_session_peak,OLD_robust_p95,OLD_within_mean
+KDI vs mean relative activation (exercise-adjusted Spearman),rho=0.207 (p=0.016),rho=0.221 (p=0.010),rho=0.136 (p=0.118),134,rho=0.001 (p=0.986),rho=0.046 (p=0.560),rho=0.034 (p=0.662)
+"Ablation, all three modalities, EMG block per normalization (weighted kappa; fixed alpha 10)",k=-0.667 (MAE 1.893),k=-0.562 (MAE 1.564),k=-0.550 (MAE 1.681),16,k=0.135 (n=14),k=0.339,k=0.326
+Rank correlation of relative activation with the session-peak version (mean over channels),1.000,0.745,0.728,174,,,

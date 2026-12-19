@@ -1,0 +1,21 @@
+pipeline,feature,mean_as_recorded,mean_small_copy,mean_change,mean_abs_change,mean_abs_change_in_healthy_sd,r
+"OLD processing (0..1 coordinates, every third frame, no filter)",angular_deviation,13.8425,14.6407,0.7982,3.2807,0.8280,0.8902
+"OLD processing (0..1 coordinates, every third frame, no filter)",rom_deviation,11.8000,12.1030,0.3030,5.8499,0.7581,0.6321
+"OLD processing (0..1 coordinates, every third frame, no filter)",smoothness,40.5582,29.0988,-11.4594,13.8395,0.9236,0.9090
+"OLD processing (0..1 coordinates, every third frame, no filter)",bilateral_difference,6.1143,5.2293,-0.8851,1.6340,0.4263,0.9186
+"NEW processing (pixel units, every frame at its own time, low-pass none, 10 Hz)",angular_deviation,12.7389,12.7768,0.0379,0.4020,0.0930,0.9959
+"NEW processing (pixel units, every frame at its own time, low-pass none, 10 Hz)",rom_deviation,8.3093,8.5181,0.2088,0.6811,0.1165,0.9894
+"NEW processing (pixel units, every frame at its own time, low-pass none, 10 Hz)",smoothness,33.9740,31.7674,-2.2067,7.1665,1.0925,0.8416
+"NEW processing (pixel units, every frame at its own time, low-pass none, 10 Hz)",bilateral_difference,4.0481,4.3731,0.3251,0.9242,0.3389,0.9242
+"NEW processing (pixel units, every frame at its own time, low-pass 2 Hz, 10 Hz)",angular_deviation,12.7000,12.6656,-0.0344,0.4432,0.1114,0.9952
+"NEW processing (pixel units, every frame at its own time, low-pass 2 Hz, 10 Hz)",rom_deviation,8.2175,8.3593,0.1418,0.6905,0.1164,0.9898
+"NEW processing (pixel units, every frame at its own time, low-pass 2 Hz, 10 Hz)",smoothness,9.8876,9.8182,-0.0694,0.7326,0.1865,0.9805
+"NEW processing (pixel units, every frame at its own time, low-pass 2 Hz, 10 Hz)",bilateral_difference,3.9775,4.2384,0.2609,0.8611,0.3263,0.9287
+"NEW processing (pixel units, every frame at its own time, low-pass 3 Hz, 10 Hz)",angular_deviation,12.7234,12.7424,0.0190,0.4351,0.1073,0.9954
+"NEW processing (pixel units, every frame at its own time, low-pass 3 Hz, 10 Hz)",rom_deviation,8.1921,8.3799,0.1878,0.6625,0.1118,0.9899
+"NEW processing (pixel units, every frame at its own time, low-pass 3 Hz, 10 Hz)",smoothness,15.9925,15.8814,-0.1111,1.5269,0.3179,0.9576
+"NEW processing (pixel units, every frame at its own time, low-pass 3 Hz, 10 Hz)",bilateral_difference,4.0317,4.2527,0.2210,0.8905,0.3264,0.9273
+"NEW processing (pixel units, every frame at its own time, low-pass 4 Hz, 10 Hz)",angular_deviation,12.7342,12.7244,-0.0097,0.4543,0.1103,0.9953
+"NEW processing (pixel units, every frame at its own time, low-pass 4 Hz, 10 Hz)",rom_deviation,8.2291,8.4441,0.2151,0.6695,0.1127,0.9898
+"NEW processing (pixel units, every frame at its own time, low-pass 4 Hz, 10 Hz)",smoothness,21.4541,21.2118,-0.2423,2.4415,0.4637,0.9357
+"NEW processing (pixel units, every frame at its own time, low-pass 4 Hz, 10 Hz)",bilateral_difference,4.0339,4.3642,0.3303,0.8742,0.3164,0.9324

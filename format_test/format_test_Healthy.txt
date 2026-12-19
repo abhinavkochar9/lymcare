@@ -1,0 +1,89 @@
+Format test on healthy videos only, and the low-pass cutoff. Healthy recordings only; no survivor file is read.
+
+PART 1. Where the movement's power lies, from the healthy videos as recorded (pixel units, every frame)
+   signals (trial x arm) with a movement: 119
+   frequency below which 95% of the power lies (Hz): median 0.24, 90th percentile 0.52, highest 1.17
+   frequency below which 99% of the power lies (Hz): median 0.53, 90th percentile 1.10, highest 2.35
+   frequency below which 99.9% of the power lies (Hz): median 1.36, 90th percentile 3.99, highest 8.66
+   cutoff (Hz)   power kept: median, lowest      what the filter removes (deg RMS): median, 90th percentile
+          2.0     99.957%,  98.509%            0.34,   1.49
+          3.0     99.978%,  99.518%            0.23,   1.05
+          4.0     99.986%,  99.697%            0.18,   0.89
+          5.0     99.991%,  99.791%            0.15,   0.74
+          6.0     99.993%,  99.843%            0.13,   0.58
+   (10 Hz output can carry nothing above 5 Hz, so the cutoff has to be under 5 Hz)
+
+PART 2. The same healthy participant in the two formats, scored against the other nine as recorded
+
+OLD processing (0..1 coordinates, every third frame, no filter)
+   trials with both versions scored: 58 of 60
+   feature                 as recorded   small copy   mean change   mean |change|   |change| in healthy SDs   r
+   angular_deviation            13.84        14.64          0.80            3.28                      0.83   0.89
+   rom_deviation                11.80        12.10          0.30            5.85                      0.76   0.63
+   smoothness                   40.56        29.10        -11.46           13.84                      0.92   0.91
+   bilateral_difference          6.11         5.23         -0.89            1.63                      0.43   0.92
+   ROM itself (deg)             90.86        95.56          4.70            7.25                             1.00
+   KDI (mean |z| of the four): as recorded 0.958, small copy 0.980, mean change +0.022, mean |change| 0.383
+   KDI change by exercise: ClaspAndSpread +0.16, DeepBreathing -0.01, HorizontalPumping -0.14, OverheadPumping +0.03, PushdownPumping +0.02, ShoulderRoll +0.05
+
+NEW processing (pixel units, every frame at its own time, low-pass none, 10 Hz)
+   trials with both versions scored: 55 of 60
+   feature                 as recorded   small copy   mean change   mean |change|   |change| in healthy SDs   r
+   angular_deviation            12.74        12.78          0.04            0.40                      0.09   1.00
+   rom_deviation                 8.31         8.52          0.21            0.68                      0.12   0.99
+   smoothness                   33.97        31.77         -2.21            7.17                      1.09   0.84
+   bilateral_difference          4.05         4.37          0.33            0.92                      0.34   0.92
+   ROM itself (deg)            103.34       103.49          0.15            0.75                             1.00
+   KDI (mean |z| of the four): as recorded 0.985, small copy 1.168, mean change +0.183, mean |change| 0.282
+   KDI change by exercise: ClaspAndSpread +0.06, DeepBreathing +0.09, HorizontalPumping +0.07, OverheadPumping +0.21, PushdownPumping +0.66, ShoulderRoll -0.08
+
+NEW processing (pixel units, every frame at its own time, low-pass 2 Hz, 10 Hz)
+   trials with both versions scored: 55 of 60
+   feature                 as recorded   small copy   mean change   mean |change|   |change| in healthy SDs   r
+   angular_deviation            12.70        12.67         -0.03            0.44                      0.11   1.00
+   rom_deviation                 8.22         8.36          0.14            0.69                      0.12   0.99
+   smoothness                    9.89         9.82         -0.07            0.73                      0.19   0.98
+   bilateral_difference          3.98         4.24          0.26            0.86                      0.33   0.93
+   ROM itself (deg)            103.37       103.44          0.07            0.70                             1.00
+   KDI (mean |z| of the four): as recorded 0.989, small copy 0.998, mean change +0.009, mean |change| 0.104
+   KDI change by exercise: ClaspAndSpread +0.00, DeepBreathing +0.05, HorizontalPumping +0.00, OverheadPumping -0.03, PushdownPumping +0.08, ShoulderRoll -0.06
+
+NEW processing (pixel units, every frame at its own time, low-pass 3 Hz, 10 Hz)
+   trials with both versions scored: 55 of 60
+   feature                 as recorded   small copy   mean change   mean |change|   |change| in healthy SDs   r
+   angular_deviation            12.72        12.74          0.02            0.44                      0.11   1.00
+   rom_deviation                 8.19         8.38          0.19            0.66                      0.11   0.99
+   smoothness                   15.99        15.88         -0.11            1.53                      0.32   0.96
+   bilateral_difference          4.03         4.25          0.22            0.89                      0.33   0.93
+   ROM itself (deg)            103.37       103.46          0.09            0.69                             1.00
+   KDI (mean |z| of the four): as recorded 0.985, small copy 1.021, mean change +0.036, mean |change| 0.123
+   KDI change by exercise: ClaspAndSpread +0.01, DeepBreathing +0.05, HorizontalPumping -0.00, OverheadPumping +0.02, PushdownPumping +0.18, ShoulderRoll -0.07
+
+NEW processing (pixel units, every frame at its own time, low-pass 4 Hz, 10 Hz)
+   trials with both versions scored: 55 of 60
+   feature                 as recorded   small copy   mean change   mean |change|   |change| in healthy SDs   r
+   angular_deviation            12.73        12.72         -0.01            0.45                      0.11   1.00
+   rom_deviation                 8.23         8.44          0.22            0.67                      0.11   0.99
+   smoothness                   21.45        21.21         -0.24            2.44                      0.46   0.94
+   bilateral_difference          4.03         4.36          0.33            0.87                      0.32   0.93
+   ROM itself (deg)            103.35       103.48          0.13            0.73                             1.00
+   KDI (mean |z| of the four): as recorded 0.985, small copy 1.058, mean change +0.074, mean |change| 0.155
+   KDI change by exercise: ClaspAndSpread +0.04, DeepBreathing +0.05, HorizontalPumping +0.01, OverheadPumping +0.07, PushdownPumping +0.30, ShoulderRoll -0.07
+
+'|change| in healthy SDs' is the change in that feature's z-score, which is what enters KDI.
+
+PART 3. Did the 3:4 crop cut the arms off? (from the as-recorded pose)
+   ClaspAndSpread     wrist outside the cropped frame:   0.0% of frames; elbow:   0.0%
+   DeepBreathing      wrist outside the cropped frame:   0.0% of frames; elbow:   0.0%
+   HorizontalPumping  wrist outside the cropped frame:   0.0% of frames; elbow:   0.0%
+   OverheadPumping    wrist outside the cropped frame:   0.0% of frames; elbow:   0.0%
+   PushdownPumping    wrist outside the cropped frame:   0.0% of frames; elbow:   0.0%
+   ShoulderRoll       wrist outside the cropped frame:   0.0% of frames; elbow:   0.0%
+
+PART 4. The stretch check of the protocol, tried on the healthy videos
+   ratio of shoulder width to shoulder-to-hip length, in pixel units, per video (median over frames)
+   videos with hips and shoulders found in both versions: 60 of 60
+   as recorded: median 0.635 (lowest 0.476, highest 0.726); small copy: median 0.638
+   small copy / as recorded, per video: median 1.002, lowest 0.960, highest 1.062
+   between participants (as recorded): median 0.630, lowest 0.603, highest 0.668, SD 0.024 (4% of the mean)
+   a 9:16 picture squeezed into 3:4 would multiply this ratio by 1.33

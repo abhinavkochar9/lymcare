@@ -1,0 +1,7 @@
+Exercise,n survivors 1-5,Survivors 1-5,Healthy,Difference (95% bootstrap interval),"Format shift, healthy only"
+Clasp and Spread,5,0.85,0.96,-0.11 (-0.51 to +0.25),+0.01
+Deep Breathing,5,0.88,1.02,-0.14 (-0.74 to +0.39),+0.04
+Horizontal Pumping,5,0.95,0.96,-0.01 (-0.47 to +0.38),+0.00
+Overhead Pumping,5,0.82,0.97,-0.15 (-0.65 to +0.34),+0.02
+Pushdown Pumping,5,1.18,0.94,+0.24 (-0.40 to +0.97),+0.18
+Shoulder Roll,5,0.83,1.02,-0.19 (-0.57 to +0.13),-0.03

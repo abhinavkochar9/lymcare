@@ -1,0 +1,7 @@
+exercise,n_survivors,n_healthy,survivor_median,healthy_median,survivor_mean,healthy_mean,survivors_above_5,healthy_above_5,mann_whitney_U,mann_whitney_p,mann_whitney_p_holm_3_pumping,mann_whitney_p_holm_all_6
+Clasp and Spread,27,10,0.79,0.79,1.04,0.96,0,0,128.0,0.8240840031520493,,1.0
+Deep Breathing,21,10,0.73,0.79,0.74,1.02,0,0,89.0,0.5124712646622135,,1.0
+Horizontal Pumping,17,10,0.78,0.76,1.0,0.96,0,0,88.0,0.9001086379302237,0.9001086379302237,1.0
+Overhead Pumping,20,10,2.13,0.85,4.0,0.97,5,0,167.0,0.003437816753212986,0.010046930432850414,0.02009386086570083
+Pushdown Pumping,28,10,1.78,0.78,2.36,0.94,1,0,229.0,0.003348976810950138,0.010046930432850414,0.02009386086570083
+Shoulder Roll,27,10,0.77,0.9,0.92,1.02,0,0,114.0,0.48324984145765937,,1.0

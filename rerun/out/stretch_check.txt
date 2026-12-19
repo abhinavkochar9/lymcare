@@ -1,0 +1,7 @@
+Stretch check (protocol section 7): shoulder width / shoulder-to-hip length, pixel units
+  survivors 6-30 (480x640): participants 23, recordings 140, median of participant medians 0.652 (lowest 0.585, highest 0.749)
+  phone format: survivors 1-5: participants 5, recordings 98, median of participant medians 0.623 (lowest 0.598, highest 0.701)
+  phone format: healthy stand-alone: participants 10, recordings 60, median of participant medians 0.630 (lowest 0.603, highest 0.668)
+  phone format, all: median 0.629
+  survivors 6-30 against phone format: +3.7%  (limit 15%; a squeezed 9:16 picture: +33%)
+  RESULT: passed, the scoring may run

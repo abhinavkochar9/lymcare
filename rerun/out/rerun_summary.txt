@@ -1,0 +1,79 @@
+Survivor pose rerun: features, KDI and the comparisons of the frozen protocol (section 8)
+survivor files in the manifest: 168; healthy main 60, small copies 60, recorded during the capture 150
+format shift, healthy only, KDI small copy minus as recorded, by exercise: 3 Hz: Clasp and Spread +0.01, Deep Breathing +0.04, Horizontal Pumping +0.00, Overhead Pumping +0.02, Pushdown Pumping +0.18, Shoulder Roll -0.03; 2 Hz: Clasp and Spread +0.00, Deep Breathing +0.04, Horizontal Pumping -0.01, Overhead Pumping -0.03, Pushdown Pumping +0.08, Shoulder Roll -0.03; 4 Hz: Clasp and Spread +0.04, Deep Breathing +0.07, Horizontal Pumping +0.02, Overhead Pumping +0.07, Pushdown Pumping +0.30, Shoulder Roll -0.02
+
+MAIN: all included survivors vs 10 healthy (stand-alone), 3 Hz
+   trials 200, participants 38 (survivors 28, healthy 10); variance: participant 0.140, residual 2.848
+   Clasp and Spread   n  27/10  survivors  1.04  healthy  0.96  diff +0.07 (-0.30 to +0.44)  Holm p   1.0000  d  0.11  | format shift +0.01  | OLD diff +1.01 (+0.54 to +1.44)
+   Deep Breathing     n  21/10  survivors  0.74  healthy  1.02  diff -0.27 (-0.79 to +0.19)  Holm p   1.0000  d -0.51  | format shift +0.04  | OLD diff -0.09 (-0.47 to +0.29)
+   Horizontal Pumping n  17/10  survivors  1.00  healthy  0.96  diff +0.04 (-0.45 to +0.55)  Holm p   1.0000  d  0.06  | format shift +0.00  | OLD diff +1.77 (+1.11 to +2.45)
+   Overhead Pumping   n  20/10  survivors  4.00  healthy  0.97  diff +3.03 (+1.16 to +5.21)  Holm p   0.0174  d  0.77  | format shift +0.02  | OLD diff +3.03 (+2.00 to +4.09)
+   Pushdown Pumping   n  28/10  survivors  2.36  healthy  0.94  diff +1.42 (+0.74 to +2.17)  Holm p   0.0005  d  0.91  | format shift +0.18  | OLD diff +3.93 (+2.87 to +5.08)
+   Shoulder Roll      n  27/10  survivors  0.92  healthy  1.02  diff -0.10 (-0.49 to +0.28)  Holm p   1.0000  d -0.17  | format shift -0.03  | OLD diff +1.19 (+0.55 to +1.85)
+   [secondary] rep_consistency: could not be fitted (LinAlgError)
+   trials by number of arms with a repetition: survivor {2: 130, 1: 10}; healthy {1: 4, 2: 56}
+   files scored / files in the comparison: survivors 140 / 168, healthy 60 / 60
+
+SENSITIVITY: cutoff 2 Hz
+   trials 200, participants 38 (survivors 28, healthy 10); variance: participant 0.103, residual 2.181
+   Clasp and Spread   n  27/10  survivors  1.05  healthy  0.97  diff +0.08 (-0.27 to +0.45)  Holm p   1.0000  d  0.12  | format shift +0.00
+   Deep Breathing     n  21/10  survivors  0.74  healthy  1.00  diff -0.26 (-0.75 to +0.18)  Holm p   1.0000  d -0.52  | format shift +0.04
+   Horizontal Pumping n  17/10  survivors  0.93  healthy  0.96  diff -0.03 (-0.45 to +0.38)  Holm p   1.0000  d -0.05  | format shift -0.01
+   Overhead Pumping   n  20/10  survivors  3.50  healthy  0.98  diff +2.52 (+0.90 to +4.39)  Holm p   0.0229  d  0.76  | format shift -0.03
+   Pushdown Pumping   n  28/10  survivors  1.93  healthy  0.95  diff +0.98 (+0.37 to +1.69)  Holm p   0.0212  d  0.68  | format shift +0.08
+   Shoulder Roll      n  27/10  survivors  0.94  healthy  1.02  diff -0.08 (-0.46 to +0.29)  Holm p   1.0000  d -0.14  | format shift -0.03
+
+SENSITIVITY: cutoff 4 Hz
+   trials 200, participants 38 (survivors 28, healthy 10); variance: participant 0.110, residual 3.709
+   Clasp and Spread   n  27/10  survivors  1.03  healthy  0.96  diff +0.07 (-0.30 to +0.43)  Holm p   1.0000  d  0.11  | format shift +0.04
+   Deep Breathing     n  21/10  survivors  0.76  healthy  1.02  diff -0.26 (-0.79 to +0.20)  Holm p   1.0000  d -0.48  | format shift +0.07
+   Horizontal Pumping n  17/10  survivors  1.09  healthy  0.95  diff +0.14 (-0.43 to +0.76)  Holm p   1.0000  d  0.16  | format shift +0.02
+   Overhead Pumping   n  20/10  survivors  4.47  healthy  0.97  diff +3.50 (+1.42 to +5.99)  Holm p   0.0141  d  0.79  | format shift +0.07
+   Pushdown Pumping   n  28/10  survivors  2.82  healthy  0.94  diff +1.88 (+1.09 to +2.70)  Holm p  <0.0001  d  1.06  | format shift +0.30
+   Shoulder Roll      n  27/10  survivors  0.93  healthy  1.02  diff -0.10 (-0.48 to +0.28)  Holm p   1.0000  d -0.17  | format shift -0.02
+
+SENSITIVITY: without the real-speed-marked takes and the fallback pairs
+   trials 188, participants 37 (survivors 27, healthy 10); variance: participant 0.179, residual 2.945
+   Clasp and Spread   n  25/10  survivors  1.06  healthy  0.96  diff +0.09 (-0.29 to +0.48)  Holm p   1.0000  d  0.14  | format shift +0.01
+   Deep Breathing     n  19/10  survivors  0.76  healthy  1.02  diff -0.26 (-0.80 to +0.20)  Holm p   1.0000  d -0.47  | format shift +0.04
+   Horizontal Pumping n  15/10  survivors  1.04  healthy  0.96  diff +0.08 (-0.45 to +0.60)  Holm p   1.0000  d  0.11  | format shift +0.00
+   Overhead Pumping   n  19/10  survivors  4.16  healthy  0.97  diff +3.19 (+1.20 to +5.53)  Holm p   0.0200  d  0.81  | format shift +0.02
+   Pushdown Pumping   n  26/10  survivors  2.46  healthy  0.94  diff +1.51 (+0.83 to +2.28)  Holm p   0.0003  d  0.96  | format shift +0.18
+   Shoulder Roll      n  24/10  survivors  0.90  healthy  1.02  diff -0.12 (-0.53 to +0.28)  Holm p   1.0000  d -0.20  | format shift -0.03
+
+SENSITIVITY: participants 1-5 assigned by the first version of the rule (classifier confidence 0.6 or more)
+   trials 182, participants 38 (survivors 28, healthy 10); variance: participant 0.051, residual 3.098
+   Clasp and Spread   n  27/10  survivors  1.03  healthy  0.96  diff +0.07 (-0.30 to +0.44)  Holm p   1.0000  d  0.11  | format shift +0.01
+   Deep Breathing     n  16/10  survivors  0.77  healthy  1.02  diff -0.25 (-0.79 to +0.21)  Holm p   1.0000  d -0.44  | format shift +0.04
+   Horizontal Pumping n  16/10  survivors  0.95  healthy  0.96  diff -0.01 (-0.50 to +0.50)  Holm p   1.0000  d -0.01  | format shift +0.00
+   Overhead Pumping   n  16/10  survivors  4.53  healthy  0.97  diff +3.56 (+1.28 to +6.26)  Holm p   0.0251  d  0.87  | format shift +0.02
+   Pushdown Pumping   n  25/10  survivors  2.42  healthy  0.94  diff +1.48 (+0.73 to +2.30)  Holm p   0.0012  d  0.91  | format shift +0.18
+   Shoulder Roll      n  22/10  survivors  0.93  healthy  1.02  diff -0.09 (-0.49 to +0.34)  Holm p   1.0000  d -0.14  | format shift -0.03
+
+SENSITIVITY: 25 healthy participants, videos recorded during the motion capture
+   trials 288, participants 53 (survivors 28, healthy 25); variance: participant 0.033, residual 2.645
+   Clasp and Spread   n  27/25  survivors  1.01  healthy  0.83  diff +0.17 (-0.10 to +0.49)  Holm p   0.7133  d  0.30  | format shift +0.01
+   Deep Breathing     n  21/23  survivors  0.79  healthy  0.86  diff -0.07 (-0.41 to +0.20)  Holm p   0.7133  d -0.14  | format shift +0.04
+   Horizontal Pumping n  17/25  survivors  1.33  healthy  0.82  diff +0.51 (-0.11 to +1.48)  Holm p   0.7133  d  0.45  | format shift +0.00
+   Overhead Pumping   n  20/25  survivors  4.10  healthy  0.84  diff +3.26 (+1.17 to +5.92)  Holm p   0.0344  d  0.88  | format shift +0.02
+   Pushdown Pumping   n  28/25  survivors  1.86  healthy  0.80  diff +1.05 (+0.55 to +1.60)  Holm p   0.0006  d  0.98  | format shift +0.18
+   Shoulder Roll      n  27/25  survivors  1.00  healthy  0.81  diff +0.19 (-0.08 to +0.48)  Holm p   0.7133  d  0.37  | format shift -0.03
+
+FORMAT-MATCHED: survivors 6-30 vs the healthy 480x640, 25 frames/s copies
+   trials 170, participants 33 (survivors 23, healthy 10); variance: participant 0.272, residual 2.943
+   Clasp and Spread   n  22/10  survivors  1.08  healthy  0.95  diff +0.12 (-0.29 to +0.54)  Holm p   1.0000  d  0.18
+   Deep Breathing     n  16/10  survivors  0.78  healthy  1.02  diff -0.23 (-0.67 to +0.17)  Holm p   1.0000  d -0.48
+   Horizontal Pumping n  12/10  survivors  1.02  healthy  0.94  diff +0.08 (-0.45 to +0.69)  Holm p   1.0000  d  0.12
+   Overhead Pumping   n  15/10  survivors  4.76  healthy  0.98  diff +3.78 (+1.38 to +6.62)  Holm p   0.0286  d  0.92
+   Pushdown Pumping   n  23/10  survivors  1.85  healthy  1.00  diff +0.85 (+0.15 to +1.70)  Holm p   0.1743  d  0.55
+   Shoulder Roll      n  22/10  survivors  0.95  healthy  1.00  diff -0.04 (-0.41 to +0.36)  Holm p   1.0000  d -0.07
+
+SURVIVORS 1-5, summarized separately (same phone format as the healthy group); difference with a participant bootstrap interval, no p
+   Clasp and Spread   n 5   0.89 vs  0.96  -0.08 (-0.44 to +0.28)
+   Deep Breathing     n 5   0.67 vs  1.02  -0.34 (-0.91 to +0.14)
+   Horizontal Pumping n 5   0.92 vs  0.96  -0.04 (-0.57 to +0.52)
+   Overhead Pumping   n 5   1.64 vs  0.97  +0.67 (+0.04 to +1.35)
+   Pushdown Pumping   n 5   1.52 vs  0.94  +0.57 (+0.11 to +0.96)
+   Shoulder Roll      n 5   0.87 vs  1.02  -0.15 (-0.61 to +0.31)
+
+REVIEWED FILES: 9 of 16 scored against the main reference (values kept on the research machine for the evaluator analysis)

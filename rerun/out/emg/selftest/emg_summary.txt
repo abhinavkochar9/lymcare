@@ -1,0 +1,12 @@
+EMG recompute (protocol section 10): 2000 Hz, band-pass 20-450 Hz, screening, SURV-A out, SURV-H in  [SELFTEST: synthetic signals]
+participants 3, recordings 18, channels screened 108
+channels by screening result: kept 104, flat 1, movement 1, saturated 1, mains 1
+SELFTEST planted faults caught: 4/4 ; clean channels wrongly screened: 0
+   main: all r median-frequency slope (fraction of Nyquist  +0.0001 (-0.0002 to +0.0003), p 0.57, n 17 / 3 participants   | OLD -0.0023 (-0.0032 to -0.0013), p 2.1e-06, n 174
+   main: all r RMS drift, last third over first third of th +0.0010 (-0.0030 to +0.0050), p 0.63, n 17 / 3 participants   | OLD +0.1481 (+0.0744 to +0.2218), p 8.2e-05, n 174
+   main: all r RMS drift, last 3 of 10 windows over first 3 -0.0668 (-0.0710 to -0.0627), p 7.8e-220, n 17 / 3 participants   | OLD +0.1481 (+0.0744 to +0.2218), p 8.2e-05, n 174
+   sensitivity median-frequency slope (fraction of Nyquist  +0.0001 (-0.0002 to +0.0003), p 0.57, n 17 / 3 participants   | OLD -0.0023 (-0.0032 to -0.0013), p 2.1e-06, n 174
+   sensitivity RMS drift, last third over first third of th +0.0010 (-0.0030 to +0.0050), p 0.63, n 17 / 3 participants   | OLD +0.1481 (+0.0744 to +0.2218), p 8.2e-05, n 174
+   sensitivity RMS drift, last 3 of 10 windows over first 3 -0.0668 (-0.0710 to -0.0627), p 7.8e-220, n 17 / 3 participants   | OLD +0.1481 (+0.0744 to +0.2218), p 8.2e-05, n 174
+OLD values: 1690 Hz assumed (1580 Hz in the feature-matrix script), no band-pass, no screening, SURV-H out, SURV-A in.
+Median frequency as a fraction of Nyquist does not depend on the assumed rate; window lengths in seconds and the band edges do.

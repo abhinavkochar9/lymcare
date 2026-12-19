@@ -1,0 +1,8 @@
+channel,kept,movement
+BICEPS_Affected,153,21
+BICEPS_NonAffected,170,4
+DELTOID_Affected,171,3
+DELTOID_NonAffected,170,4
+FOREARM_Affected,171,3
+FOREARM_NonAffected,170,4
+all channels,1005,39

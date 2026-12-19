@@ -1,0 +1,32 @@
+Scoreability of the recordings of the main comparison (descriptive; added after the scoring run, protocol amendment 5)
+an arm is scored when it has a signal (30 or more frames with shoulder and elbow visible) and the repetition finder returns a cycle
+
+survivors 6-30: recordings 138, scored 110, not scored 28  ({'signal, but no repetition found': 28})
+   exercise            files  not scored | no signal | signal, no repetition || signal length s (not scored / scored) | angle range deg (not scored / scored) | frames with the arm visible (not scored / scored)
+   DeepBreathing         23          7 |         0 |                     7 ||     36 / 34                   |     22 / 17                  |   1.00 / 1.00  
+   OverheadPumping       23          8 |         0 |                     8 ||     34 / 41                   |    153 / 140                 |   1.00 / 1.00  
+   PushdownPumping       23          0 |         0 |                     0 ||      - / 39                   |      - / 149                 |      - / 1.00  
+   HorizontalPumping     23         11 |         0 |                    11 ||     34 / 33                   |     84 / 82                  |   1.00 / 1.00  
+   ShoulderRoll          23          1 |         0 |                     1 ||     34 / 30                   |      7 / 13                  |   1.00 / 1.00  
+   ClaspAndSpread        23          1 |         0 |                     1 ||     26 / 41                   |     99 / 140                 |   1.00 / 1.00  
+
+survivors 1-5: recordings 30, scored 30, not scored 0  ({})
+   exercise            files  not scored | no signal | signal, no repetition || signal length s (not scored / scored) | angle range deg (not scored / scored) | frames with the arm visible (not scored / scored)
+   DeepBreathing          5          0 |         0 |                     0 ||      - / 27                   |      - / 16                  |      - / 1.00  
+   OverheadPumping        5          0 |         0 |                     0 ||      - / 27                   |      - / 136                 |      - / 1.00  
+   PushdownPumping        5          0 |         0 |                     0 ||      - / 29                   |      - / 140                 |      - / 1.00  
+   HorizontalPumping      5          0 |         0 |                     0 ||      - / 28                   |      - / 80                  |      - / 1.00  
+   ShoulderRoll           5          0 |         0 |                     0 ||      - / 26                   |      - / 17                  |      - / 1.00  
+   ClaspAndSpread         5          0 |         0 |                     0 ||      - / 34                   |      - / 137                 |      - / 1.00  
+
+healthy: recordings 60, scored 60, not scored 0  ({})
+   exercise            files  not scored | no signal | signal, no repetition || signal length s (not scored / scored) | angle range deg (not scored / scored) | frames with the arm visible (not scored / scored)
+   DeepBreathing         10          0 |         0 |                     0 ||      - / 28                   |      - / 20                  |      - / 1.00  
+   OverheadPumping       10          0 |         0 |                     0 ||      - / 26                   |      - / 154                 |      - / 1.00  
+   PushdownPumping       10          0 |         0 |                     0 ||      - / 29                   |      - / 161                 |      - / 1.00  
+   HorizontalPumping     10          0 |         0 |                     0 ||      - / 25                   |      - / 84                  |      - / 1.00  
+   ShoulderRoll          10          0 |         0 |                     0 ||      - / 18                   |      - / 17                  |      - / 1.00  
+   ClaspAndSpread        10          0 |         0 |                     0 ||      - / 29                   |      - / 155                 |      - / 1.00  
+
+survivors 6-30, not scored, by the take's marks: {'no mark': 27, 'real-speed mark': 1} | all takes: {'no mark': 125, 'real-speed mark': 13}
+not-scored survivor arms with a signal: 56; angle range under 10 degrees: 6, 10 to 30: 7, 30 or more: 43

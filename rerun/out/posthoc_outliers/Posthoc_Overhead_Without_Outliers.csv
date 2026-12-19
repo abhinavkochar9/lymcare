@@ -1,0 +1,3 @@
+analysis,n_survivors,n_healthy,survivor_mean,healthy_mean,difference,ci_lo,ci_hi,effect_size_d,p,p_holm_six,survivor_median,healthy_median,mann_whitney_p,share_of_summed_survivor_KDI_in_the_excluded
+all scored recordings (primary),20,10,4.0,0.97,3.03,1.16,5.21,0.77,0.003470157084330372,0.01735078542165186,2.13,0.85,0.003437816753212986,
+without the 5 Overhead Pumping survivor recordings above 5 (post hoc),15,10,1.78,0.97,0.81,0.18,1.49,0.88,0.014844714413138558,0.07422357206569279,1.55,0.85,0.021334844286149877,0.666

@@ -1,0 +1,11 @@
+EMG recompute (protocol section 10): 2000 Hz, band-pass 20-450 Hz, screening, SURV-A out, SURV-H in
+participants 29, recordings 174, channels screened 1044
+channels by screening result: kept 1005, movement 39
+   main: all r median-frequency slope (fraction of Nyquist  -0.0022 (-0.0030 to -0.0015), p 1.2e-08, n 174 / 29 participants   | OLD -0.0023 (-0.0032 to -0.0013), p 2.1e-06, n 174
+   main: all r RMS drift, last third over first third of th +0.1787 (+0.0954 to +0.2619), p 2.6e-05, n 174 / 29 participants   | OLD +0.1481 (+0.0744 to +0.2218), p 8.2e-05, n 174
+   main: all r RMS drift, last 3 of 10 windows over first 3 +0.2086 (+0.1020 to +0.3152), p 0.00013, n 174 / 29 participants   | OLD +0.1481 (+0.0744 to +0.2218), p 8.2e-05, n 174
+   sensitivity median-frequency slope (fraction of Nyquist  -0.0024 (-0.0033 to -0.0016), p 2.2e-08, n 150 / 25 participants   | OLD -0.0023 (-0.0032 to -0.0013), p 2.1e-06, n 174
+   sensitivity RMS drift, last third over first third of th +0.1648 (+0.0801 to +0.2496), p 0.00014, n 150 / 25 participants   | OLD +0.1481 (+0.0744 to +0.2218), p 8.2e-05, n 174
+   sensitivity RMS drift, last 3 of 10 windows over first 3 +0.1927 (+0.0865 to +0.2990), p 0.00038, n 150 / 25 participants   | OLD +0.1481 (+0.0744 to +0.2218), p 8.2e-05, n 174
+OLD values: 1690 Hz assumed (1580 Hz in the feature-matrix script), no band-pass, no screening, SURV-H out, SURV-A in.
+Median frequency as a fraction of Nyquist does not depend on the assumed rate; window lengths in seconds and the band edges do.

@@ -1,0 +1,13 @@
+Figure 3, what is drawn (one point per scored recording; black bar = median)
+Clasp and Spread   Survivors n 27  median 0.79  highest 3.38  above 5: 0
+Clasp and Spread   Healthy   n 10  median 0.79  highest 1.82  above 5: 0
+Deep Breathing     Survivors n 21  median 0.73  highest 1.62  above 5: 0
+Deep Breathing     Healthy   n 10  median 0.79  highest 2.95  above 5: 0
+Horizontal Pumping Survivors n 17  median 0.78  highest 3.58  above 5: 0
+Horizontal Pumping Healthy   n 10  median 0.76  highest 2.59  above 5: 0
+Overhead Pumping   Survivors n 20  median 2.13  highest 17.19  above 5: 5
+Overhead Pumping   Healthy   n 10  median 0.85  highest 2.46  above 5: 0
+Pushdown Pumping   Survivors n 28  median 1.78  highest 8.83  above 5: 1
+Pushdown Pumping   Healthy   n 10  median 0.78  highest 2.05  above 5: 0
+Shoulder Roll      Survivors n 27  median 0.77  highest 3.57  above 5: 0
+Shoulder Roll      Healthy   n 10  median 0.90  highest 2.11  above 5: 0

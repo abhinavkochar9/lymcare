@@ -1,0 +1,33 @@
+Vicon range of motion, survivors against healthy (protocol amendment 6)  [SELFTEST: healthy files only; healthy participants with odd numbers stand in for survivors; no survivor file is opened]
+survivor: files on record 90 from 15 participants; usable 90; subject name does not match the folder: 0 files in 0 folder(s)
+healthy: files on record 90 from 15 participants; usable 84; subject name does not match the folder: 6 files in 1 folder(s)
+
+MAIN: usable recordings; healthy files whose subject name does not match their folder left out
+   recordings 168, participants 28 (survivors 15, healthy 13)
+   Clasp and Spread   n 15/13  survivors   88.7  healthy   93.2  diff   -4.6 (-16.8 to +6.5)  d -0.26  Holm p 1.0000  | medians 91.3 / 95.3, rank test Holm p 1.0000
+   Deep Breathing     n 15/13  survivors   12.0  healthy   10.0  diff   +2.0 (-2.2 to +6.7)  d +0.33  Holm p 1.0000  | medians 12.5 / 9.4, rank test Holm p 1.0000
+   Horizontal Pumping n 15/13  survivors   56.1  healthy   57.9  diff   -1.8 (-9.8 to +5.8)  d -0.16  Holm p 1.0000  | medians 62.3 / 59.7, rank test Holm p 1.0000
+   Overhead Pumping   n 15/13  survivors   88.5  healthy  100.1  diff  -11.6 (-26.4 to +2.3)  d -0.54  Holm p 0.6858  | medians 90.6 / 103.5, rank test Holm p 1.0000
+   Pushdown Pumping   n 15/13  survivors   92.7  healthy  100.1  diff   -7.4 (-17.8 to +3.0)  d -0.48  Holm p 0.8502  | medians 97.6 / 102.7, rank test Holm p 1.0000
+   Shoulder Roll      n 15/13  survivors   28.3  healthy   24.4  diff   +4.0 (-1.8 to +10.2)  d +0.46  Holm p 0.8502  | medians 25.8 / 24.5, rank test Holm p 1.0000
+
+SENSITIVITY: the same, with those healthy files included under their folder's participant
+   recordings 174, participants 29 (survivors 15, healthy 14)
+   Clasp and Spread   n 15/14  survivors   88.7  healthy   92.3  diff   -3.6 (-16.5 to +7.9)  d -0.20  Holm p 1.0000  | medians 91.3 / 93.3, rank test Holm p 1.0000
+   Deep Breathing     n 15/14  survivors   12.0  healthy   10.1  diff   +2.0 (-2.2 to +6.1)  d +0.32  Holm p 1.0000  | medians 12.5 / 9.4, rank test Holm p 1.0000
+   Horizontal Pumping n 15/14  survivors   56.1  healthy   57.8  diff   -1.7 (-9.3 to +5.8)  d -0.15  Holm p 1.0000  | medians 62.3 / 59.3, rank test Holm p 1.0000
+   Overhead Pumping   n 15/14  survivors   88.5  healthy   98.9  diff  -10.4 (-26.0 to +3.1)  d -0.49  Holm p 0.9646  | medians 90.6 / 101.5, rank test Holm p 1.0000
+   Pushdown Pumping   n 15/14  survivors   92.7  healthy   99.0  diff   -6.3 (-17.3 to +3.7)  d -0.41  Holm p 1.0000  | medians 97.6 / 100.1, rank test Holm p 1.0000
+   Shoulder Roll      n 15/14  survivors   28.3  healthy   24.6  diff   +3.7 (-2.0 to +9.9)  d +0.44  Holm p 1.0000  | medians 25.8 / 25.6, rank test Holm p 1.0000
+
+video range of motion of the rerun (difference, Holm p), for comparison: Clasp and Spread -12.7 (0.0185); Deep Breathing -1.7 (1); Horizontal Pumping -2.6 (1); Overhead Pumping -35.4 (0.000884); Pushdown Pumping -13.6 (0.00115); Shoulder Roll -0.9 (1)
+
+   ok    six exercises in each table
+   ok    180 healthy files read, 174 usable (the 16 Dec count)
+   ok    six files do not match their folder, all in one folder (the 16 Dec count)
+   ok    main leaves those six out, the sensitivity run includes them
+   ok    every range of motion is between 0 and 180 degrees
+   ok    intervals contain the differences
+   ok    Holm p is not below the unadjusted p
+
+SELFTEST: 7 of 7 checks passed (healthy files only)

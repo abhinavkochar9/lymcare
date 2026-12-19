@@ -1,0 +1,8 @@
+channel,flat,kept,mains,movement,saturated
+BICEPS_Affected,0,17,0,0,1
+BICEPS_NonAffected,0,18,0,0,0
+DELTOID_Affected,1,17,0,0,0
+DELTOID_NonAffected,0,17,0,1,0
+FOREARM_Affected,0,17,1,0,0
+FOREARM_NonAffected,0,18,0,0,0
+all channels,1,104,1,1,1

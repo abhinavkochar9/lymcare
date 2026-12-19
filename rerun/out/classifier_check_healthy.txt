@@ -1,0 +1,29 @@
+Exercise classifier on healthy recordings of known exercise (fed as rerun_assign_1to5.py feeds it)
+'would be assigned' = label right and confidence >= 0.6, the protocol's rule for participants 1 to 5
+
+healthy stand-alone recordings, as recorded (the phone format of participants 1 to 5): 60 files
+   label right 54 (90%); confidence >= 0.6: 21 (35%); would be assigned 21 (35%); median confidence 0.56
+   DeepBreathing      files  10  label right   7  confidence >= 0.6   0  would be assigned   0   mistaken for: ShoulderRoll 3
+   OverheadPumping    files  10  label right  10  confidence >= 0.6   0  would be assigned   0
+   PushdownPumping    files  10  label right   8  confidence >= 0.6   8  would be assigned   8   mistaken for: ClaspAndSpread 2
+   HorizontalPumping  files  10  label right  10  confidence >= 0.6   5  would be assigned   5
+   ShoulderRoll       files  10  label right   9  confidence >= 0.6   0  would be assigned   0   mistaken for: OverheadPumping 1
+   ClaspAndSpread     files  10  label right  10  confidence >= 0.6   8  would be assigned   8
+
+the same recordings as 480x640, 25 frames/s copies: 60 files
+   label right 51 (85%); confidence >= 0.6: 27 (45%); would be assigned 27 (45%); median confidence 0.55
+   DeepBreathing      files  10  label right   7  confidence >= 0.6   0  would be assigned   0   mistaken for: OverheadPumping 1, ShoulderRoll 2
+   OverheadPumping    files  10  label right  10  confidence >= 0.6   0  would be assigned   0
+   PushdownPumping    files  10  label right   8  confidence >= 0.6   7  would be assigned   7   mistaken for: ClaspAndSpread 2
+   HorizontalPumping  files  10  label right  10  confidence >= 0.6  10  would be assigned  10
+   ShoulderRoll       files  10  label right   6  confidence >= 0.6   0  would be assigned   0   mistaken for: OverheadPumping 4
+   ClaspAndSpread     files  10  label right  10  confidence >= 0.6  10  would be assigned  10
+
+healthy videos recorded during the motion capture (25 participants): 150 files
+   label right 136 (91%); confidence >= 0.6: 61 (41%); would be assigned 61 (41%); median confidence 0.58
+   DeepBreathing      files  25  label right  19  confidence >= 0.6   0  would be assigned   0   mistaken for: ShoulderRoll 6
+   OverheadPumping    files  25  label right  25  confidence >= 0.6   3  would be assigned   3
+   PushdownPumping    files  25  label right  23  confidence >= 0.6  19  would be assigned  19   mistaken for: ClaspAndSpread 1, HorizontalPumping 1
+   HorizontalPumping  files  25  label right  25  confidence >= 0.6  21  would be assigned  21
+   ShoulderRoll       files  25  label right  23  confidence >= 0.6   1  would be assigned   1   mistaken for: DeepBreathing 1, OverheadPumping 1
+   ClaspAndSpread     files  25  label right  21  confidence >= 0.6  17  would be assigned  17   mistaken for: HorizontalPumping 1, PushdownPumping 3
