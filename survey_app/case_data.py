@@ -38,7 +38,7 @@ import base64
 import numpy as np
 import pandas as pd
 
-ROOT = "/home/arkrnr/research/projects/lymphfit/LF_Prototype"
+ROOT = os.path.expanduser("~/research/projects/lymphfit/LF_Prototype")
 PT_DIR = os.path.join(ROOT, "data/Patient_Temporal")
 EX_DIR = os.path.join(ROOT, "data/Expert_Temporal")
 EMG_DIR = os.path.join(ROOT, "data/EMG_Dataset_TOLF-B")

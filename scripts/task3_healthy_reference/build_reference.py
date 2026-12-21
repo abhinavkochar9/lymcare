@@ -63,8 +63,8 @@ from scipy.signal import find_peaks, savgol_filter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from vicon import read_vicon, trial_angles
 
-MOTION = "/home/arkrnr/research/datasets/lymphfit_healthy/motion"
-ROOT = "/home/arkrnr/research/projects/lymphfit/LF_Prototype"
+MOTION = os.path.expanduser("~/research/datasets/lymphfit_healthy/motion")
+ROOT = os.path.expanduser("~/research/projects/lymphfit/LF_Prototype")
 OUT = os.path.join(ROOT, "revision/results/task3_healthy_reference")
 FIG = os.path.join(OUT, "figures")
 os.makedirs(FIG, exist_ok=True)

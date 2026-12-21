@@ -1,9 +1,13 @@
 """
-Build cases.json for the evaluation app from the SELECTED 20 cases.
+Build cases.json for the evaluation app.
 
-Source of truth: revision/results/task3_healthy_reference/selected_cases.csv
-(10 patients x {best, worst}), produced by deviation_scoring.py and
-fetch_case_videos.py.
+Source of truth: revision/results/task3_healthy_reference/selected_cases.csv,
+produced by deviation_scoring.py and fetch_case_videos.py. It lists 20
+candidate cases (10 patients x {best, worst}). Eight of the ten pairs are
+served to the evaluators: 16 cases from eight survivors, as the paper
+reports. The two pairs left out for exercise balance (see N_KEEP and
+BALANCE_DROP below) stay in cases.json, marked as excluded, so that the
+selection can be audited.
 
 Blinding rules enforced here:
   * the LYMCARE best/worst label is stored ONLY under a key the UI never renders
@@ -24,12 +28,12 @@ import glob
 import hashlib
 import pandas as pd
 
-ROOT = "/home/arkrnr/research/projects/lymphfit/LF_Prototype"
+ROOT = os.path.expanduser("~/research/projects/lymphfit/LF_Prototype")
 SEL = os.path.join(ROOT, "revision/results/task3_healthy_reference/selected_cases.csv")
 # The DE-IDENTIFIED set: faces pixelated, audio stripped (Dr. Lee, 2026-08-12;
 # see revision/scripts/blur_faces.py). The app must never serve an original.
-PVID = "/home/arkrnr/research/datasets/lymphfit_patient_videos_blurred"
-BATCH = "/home/arkrnr/research/experiments/lymphfit_gvhmr_revision/batch"
+PVID = os.path.expanduser("~/research/datasets/lymphfit_patient_videos_blurred")
+BATCH = os.path.expanduser("~/research/experiments/lymphfit_gvhmr_revision/batch")
 
 # Dr. Lee, 2026-08-12 13:01: reduce 10 cases to 8.
 # Dr. Lee, 2026-08-13: balance the rated exercises across the 8 - her target is

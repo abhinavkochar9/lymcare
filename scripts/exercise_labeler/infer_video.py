@@ -25,7 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from features import trial_features, JOINTS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = "/home/arkrnr/research/projects/lymphfit/LF_Prototype"
+ROOT = os.path.expanduser("~/research/projects/lymphfit/LF_Prototype")
 MODEL_PATH = os.path.join(ROOT, "revision/results/exercise_labeler/exercise_classifier.joblib")
 POSE_TASK = os.path.join(HERE, "assets/pose_landmarker.task")
 

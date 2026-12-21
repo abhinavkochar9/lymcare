@@ -34,7 +34,7 @@ import joblib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from features import trial_features, JOINTS
 
-ROOT = "/home/arkrnr/research/projects/lymphfit/LF_Prototype"
+ROOT = os.path.expanduser("~/research/projects/lymphfit/LF_Prototype")
 PT = os.path.join(ROOT, "data/Patient_Temporal")
 OUT = os.path.join(ROOT, "revision/results/exercise_labeler")
 os.makedirs(OUT, exist_ok=True)

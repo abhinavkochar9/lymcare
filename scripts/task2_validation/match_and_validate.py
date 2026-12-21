@@ -33,14 +33,14 @@ import pandas as pd
 from scipy.optimize import linear_sum_assignment
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = "/home/arkrnr/research/projects/lymphfit/LF_Prototype"
+ROOT = os.path.expanduser("~/research/projects/lymphfit/LF_Prototype")
 sys.path.insert(0, os.path.join(ROOT, "revision/scripts/task3_healthy_reference"))
 sys.path.insert(0, os.path.join(ROOT, "revision/scripts/exercise_labeler"))
 from vicon import read_vicon, trial_angles              # noqa: E402
 from infer_video import extract_channels                # noqa: E402
 
-MOTION = "/home/arkrnr/research/datasets/lymphfit_healthy/motion"
-VIDEOS = "/home/arkrnr/research/datasets/lymphfit_healthy/videos"
+MOTION = os.path.expanduser("~/research/datasets/lymphfit_healthy/motion")
+VIDEOS = os.path.expanduser("~/research/datasets/lymphfit_healthy/videos")
 OUT = os.path.join(ROOT, "revision/results/task2_validation")
 os.makedirs(OUT, exist_ok=True)
 

@@ -1,8 +1,7 @@
-# LYMCARE: protocol, analysis code and aggregate results
+# LYMCARE: A Feasibility Study of Exercise-Specific Multimodal Movement Assessment in Breast Cancer Rehabilitation
 
-Companion repository of the manuscript *LYMCARE: a multimodal camera-based framework for assessing
-therapeutic exercise in breast-cancer-related lymphedema rehabilitation* (IEEE Journal of Biomedical
-and Health Informatics, second revision).
+Companion repository of the manuscript of that title (IEEE Journal of Biomedical and Health
+Informatics, second revision): protocol, analysis code and aggregate results.
 
 It holds four things and nothing else:
 
@@ -21,7 +20,7 @@ for a single participant, recording or rated case, no evaluator ratings and no l
 | `rerun/RERUN_PROTOCOL.md` | The protocol (version 3) and amendments 1 to 7 |
 | `rerun/rerun_*.py` | Analysis scripts, one per protocol section (pose extraction, scoring and cohort comparison, sensitivity analyses, motion capture, EMG, cross-modal analyses, post hoc checks, Figure 3) |
 | `rerun/out/` | Aggregate outputs of those scripts; `selftest/` folders hold the outputs of the code tests run before any survivor value was examined |
-| `evaluation/` | Agreement analysis of the two evaluator panels, its self-test, and the aggregate agreement tables |
+| `evaluation/` | Agreement analysis of the two evaluator panels, its self-test, the agreement functions it loads (`agreement_functions.py`), and the aggregate agreement tables |
 | `format_test/` | Test of how video format alone moves the kinematic features, in healthy recordings |
 | `scripts/` | Modules the analysis scripts import: motion-capture reader, repetition finder, cohort model and bootstrap, exercise classifier features |
 | `survey_app/` | The blinded-evaluation application (Streamlit): rubric, sign-in, case viewer, response store, agreement analysis |
@@ -59,6 +58,7 @@ The files are the ones the analysis used, with these changes made for publicatio
 - The files of Figure 3 are not included, because every point in them is one recording.
 - The lists of recordings used by the scripts (file names, checksums, exercise assignments) are not
   included.
+- Paths that named the account on the research machine are written from the home directory (`~`).
 
 No number in any table was changed.
 
@@ -67,7 +67,9 @@ No number in any table was changed.
 The scripts read the study data from paths on the study's research machine and cannot be run
 without those data. `rerun/rerun_common.py` defines the paths. The scripts import the modules in
 `scripts/` from the study workspace (`revision/scripts/...`; `scripts/kdi_cohort/mixed_model.py`
-is `revision/results_revision/01_kdi_cohort/mixed_model.py` there). The self-tests
+is `revision/results_revision/01_kdi_cohort/mixed_model.py` there;
+`evaluation/agreement_functions.py` holds the three functions the agreement analysis loads from
+the first-revision agreement script, which is not included). The self-tests
 (`--selftest`) run on healthy or synthetic data only.
 
 Python 3 with numpy, pandas, scipy, statsmodels, scikit-learn, matplotlib, OpenCV and MediaPipe;
